@@ -1,0 +1,758 @@
+{
+ "rows_total": 675,
+ "years": {
+  "2021": 335,
+  "2022": 340
+ },
+ "unique_buildings_by_name": 340,
+ "unique_addresses": 331,
+ "buildings_both_years": 335,
+ "buildings_only_2022": 5,
+ "buildings_only_2021": 0,
+ "valid_eui_rows": 674,
+ "zero_eui_rows": 1,
+ "zero_eui_record": [
+  {
+   "Year": 2022,
+   "Department": "General Services",
+   "Building_Name": "Police - Aviation / K9",
+   "Square_Footage": 9466
+  }
+ ],
+ "totals_all_rows": {
+  "square_footage": 40692923,
+  "total_energy_kbtu": 2682980776,
+  "total_energy_costs": 67851995.23,
+  "electricity_costs": 55791423.87,
+  "natural_gas_costs": 8504660.46
+ },
+ "cost_mix_derived": {
+  "electricity_share_pct": 82.23,
+  "natural_gas_share_pct": 12.53,
+  "other_share_pct": 5.24
+ },
+ "overall_eui": {
+  "median": 60.8,
+  "mean": 93.56,
+  "weighted_derived": 65.95,
+  "min": 0.6,
+  "max": 1297.9
+ },
+ "benchmark_national": {
+  "basis_rows": 674,
+  "above_rows": 253,
+  "above_share_pct": 37.54,
+  "at_or_below_rows": 421,
+  "median_std_diff_pct_derived": -12.99,
+  "above_median_std_diff_pct_derived": 33.18
+ },
+ "benchmark_regional_south": {
+  "above_rows": 258,
+  "above_share_pct": 38.28
+ },
+ "by_year": {
+  "2021": {
+   "rows": 335,
+   "median_eui": 58.7,
+   "mean_eui": 92.38,
+   "weighted_eui_derived": 64.06,
+   "above_rows": 118,
+   "above_share_pct": 35.22,
+   "total_costs": 31280022.38,
+   "square_footage": 20289764
+  },
+  "2022": {
+   "rows": 339,
+   "median_eui": 62.5,
+   "mean_eui": 94.73,
+   "weighted_eui_derived": 67.83,
+   "above_rows": 135,
+   "above_share_pct": 39.82,
+   "total_costs": 36571972.85,
+   "square_footage": 20393693
+  }
+ },
+ "by_department": [
+  {
+   "department": "MNPS",
+   "rows": 278,
+   "median_eui": 50.05,
+   "mean_eui": 52.85,
+   "weighted_eui_derived": 52.22,
+   "square_footage": 26719304,
+   "sqft_share_pct": 65.68,
+   "total_costs": 39412635.3,
+   "cost_share_pct": 58.09,
+   "above_rows": 55,
+   "above_share_pct": 19.78,
+   "small_group_under_30": false
+  },
+  {
+   "department": "General Services",
+   "rows": 179,
+   "median_eui": 91.2,
+   "mean_eui": 176.23,
+   "weighted_eui_derived": 94.48,
+   "square_footage": 7007202,
+   "sqft_share_pct": 17.22,
+   "total_costs": 14307153.76,
+   "cost_share_pct": 21.09,
+   "above_rows": 108,
+   "above_share_pct": 60.34,
+   "small_group_under_30": false
+  },
+  {
+   "department": "Parks",
+   "rows": 93,
+   "median_eui": 68.8,
+   "mean_eui": 71.1,
+   "weighted_eui_derived": 101.17,
+   "square_footage": 1535640,
+   "sqft_share_pct": 3.77,
+   "total_costs": 3532535.06,
+   "cost_share_pct": 5.21,
+   "above_rows": 35,
+   "above_share_pct": 37.63,
+   "small_group_under_30": false
+  },
+  {
+   "department": "Library",
+   "rows": 40,
+   "median_eui": 83.85,
+   "mean_eui": 95.89,
+   "weighted_eui_derived": 163.87,
+   "square_footage": 1036806,
+   "sqft_share_pct": 2.55,
+   "total_costs": 3162788.46,
+   "cost_share_pct": 4.66,
+   "above_rows": 25,
+   "above_share_pct": 62.5,
+   "small_group_under_30": false
+  },
+  {
+   "department": "Sheriff's Office",
+   "rows": 5,
+   "median_eui": 49.8,
+   "mean_eui": 69.7,
+   "weighted_eui_derived": 67.7,
+   "square_footage": 1702087,
+   "sqft_share_pct": 4.18,
+   "total_costs": 2944489.48,
+   "cost_share_pct": 4.34,
+   "above_rows": 2,
+   "above_share_pct": 40.0,
+   "small_group_under_30": true
+  },
+  {
+   "department": "MTA",
+   "rows": 6,
+   "median_eui": 77.4,
+   "mean_eui": 81.73,
+   "weighted_eui_derived": 68.8,
+   "square_footage": 1262672,
+   "sqft_share_pct": 3.1,
+   "total_costs": 1518066.15,
+   "cost_share_pct": 2.24,
+   "above_rows": 2,
+   "above_share_pct": 33.33,
+   "small_group_under_30": true
+  },
+  {
+   "department": "MAC",
+   "rows": 14,
+   "median_eui": 44.35,
+   "mean_eui": 45.64,
+   "weighted_eui_derived": 51.89,
+   "square_footage": 308134,
+   "sqft_share_pct": 0.76,
+   "total_costs": 964591.82,
+   "cost_share_pct": 1.42,
+   "above_rows": 4,
+   "above_share_pct": 28.57,
+   "small_group_under_30": true
+  },
+  {
+   "department": "Fire Dept.",
+   "rows": 32,
+   "median_eui": 89.65,
+   "mean_eui": 95.93,
+   "weighted_eui_derived": 84.29,
+   "square_footage": 290234,
+   "sqft_share_pct": 0.71,
+   "total_costs": 626643.45,
+   "cost_share_pct": 0.92,
+   "above_rows": 19,
+   "above_share_pct": 59.38,
+   "small_group_under_30": false
+  },
+  {
+   "department": "Farmers' Market",
+   "rows": 2,
+   "median_eui": 184.4,
+   "mean_eui": 184.4,
+   "weighted_eui_derived": 184.39,
+   "square_footage": 151948,
+   "sqft_share_pct": 0.37,
+   "total_costs": 571947.86,
+   "cost_share_pct": 0.84,
+   "above_rows": 0,
+   "above_share_pct": 0.0,
+   "small_group_under_30": true
+  },
+  {
+   "department": "Fairgrounds",
+   "rows": 6,
+   "median_eui": 35.55,
+   "mean_eui": 31.22,
+   "weighted_eui_derived": 33.22,
+   "square_footage": 493220,
+   "sqft_share_pct": 1.21,
+   "total_costs": 446878.2,
+   "cost_share_pct": 0.66,
+   "above_rows": 0,
+   "above_share_pct": 0.0,
+   "small_group_under_30": true
+  },
+  {
+   "department": "NDOT",
+   "rows": 16,
+   "median_eui": 77.0,
+   "mean_eui": 65.93,
+   "weighted_eui_derived": 75.5,
+   "square_footage": 139730,
+   "sqft_share_pct": 0.34,
+   "total_costs": 287327.2,
+   "cost_share_pct": 0.42,
+   "above_rows": 2,
+   "above_share_pct": 12.5,
+   "small_group_under_30": true
+  },
+  {
+   "department": "Health",
+   "rows": 3,
+   "median_eui": 52.0,
+   "mean_eui": 72.2,
+   "weighted_eui_derived": 77.22,
+   "square_footage": 36480,
+   "sqft_share_pct": 0.09,
+   "total_costs": 76938.49,
+   "cost_share_pct": 0.11,
+   "above_rows": 1,
+   "above_share_pct": 33.33,
+   "small_group_under_30": true
+  }
+ ],
+ "by_cbecs_category": [
+  {
+   "category": "Education",
+   "rows": 294,
+   "median_eui": 49.85,
+   "above_share_pct": 21.43,
+   "small_group_under_30": false
+  },
+  {
+   "category": "Public Assembly",
+   "rows": 137,
+   "median_eui": 75.3,
+   "above_share_pct": 41.61,
+   "small_group_under_30": false
+  },
+  {
+   "category": "Public Order & Safety",
+   "rows": 114,
+   "median_eui": 84.5,
+   "above_share_pct": 49.12,
+   "small_group_under_30": false
+  },
+  {
+   "category": "Other",
+   "rows": 44,
+   "median_eui": 109.8,
+   "above_share_pct": 50.0,
+   "small_group_under_30": false
+  },
+  {
+   "category": "Service",
+   "rows": 28,
+   "median_eui": 55.55,
+   "above_share_pct": 57.14,
+   "small_group_under_30": true
+  },
+  {
+   "category": "Office",
+   "rows": 27,
+   "median_eui": 96.9,
+   "above_share_pct": 77.78,
+   "small_group_under_30": true
+  },
+  {
+   "category": "Warehouse - Nonrefrigerated",
+   "rows": 13,
+   "median_eui": 37.0,
+   "above_share_pct": 84.62,
+   "small_group_under_30": true
+  },
+  {
+   "category": "Healthcare - Outpatient",
+   "rows": 9,
+   "median_eui": 66.3,
+   "above_share_pct": 33.33,
+   "small_group_under_30": true
+  },
+  {
+   "category": "Lodging",
+   "rows": 4,
+   "median_eui": 95.25,
+   "above_share_pct": 100.0,
+   "small_group_under_30": true
+  },
+  {
+   "category": "Food Service",
+   "rows": 2,
+   "median_eui": 184.4,
+   "above_share_pct": 0.0,
+   "small_group_under_30": true
+  },
+  {
+   "category": "Vacant",
+   "rows": 2,
+   "median_eui": 2.9,
+   "above_share_pct": 0.0,
+   "small_group_under_30": true
+  }
+ ],
+ "top10_by_eui": [
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 12 Hermitage",
+   "address": "4246 Andrew Jackson Pkwy",
+   "square_footage": 280,
+   "eui": 1297.9,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 1039.51,
+   "total_energy_costs": 13141.85
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 12 Hermitage",
+   "address": "4246 Andrew Jackson Pkwy",
+   "square_footage": 280,
+   "eui": 1192.4,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 946.88,
+   "total_energy_costs": 11006.76
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 11 Joelton New",
+   "address": "7107 Whites Creek Pike",
+   "square_footage": 459,
+   "eui": 1166.1,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 923.79,
+   "total_energy_costs": 21199.49
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 01 Picture Ridge",
+   "address": "3801 Picture Ridge Terrace",
+   "square_footage": 459,
+   "eui": 1150.3,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 909.92,
+   "total_energy_costs": 21317.14
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 09 Pasquo",
+   "address": "8871 Griffith Road",
+   "square_footage": 459,
+   "eui": 1142.5,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 903.07,
+   "total_energy_costs": 19091.63
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 09 Pasquo",
+   "address": "8871 Griffith Road",
+   "square_footage": 459,
+   "eui": 1127.4,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 889.82,
+   "total_energy_costs": 17201.65
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 01 Picture Ridge",
+   "address": "3801 Picture Ridge Terrace",
+   "square_footage": 459,
+   "eui": 1106.3,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 871.29,
+   "total_energy_costs": 21929.05
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 11 Joelton New",
+   "address": "7107 Whites Creek Pike",
+   "square_footage": 459,
+   "eui": 1059.1,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 829.85,
+   "total_energy_costs": 17923.09
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 06 Greer Rd",
+   "address": "2586 Greer Road",
+   "square_footage": 459,
+   "eui": 1047.9,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 820.02,
+   "total_energy_costs": 16678.0
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 07 Sullivans Ridge",
+   "address": "8072 Old Charlotte Pike",
+   "square_footage": 459,
+   "eui": 1003.3,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 780.86,
+   "total_energy_costs": 16793.21
+  }
+ ],
+ "top10_by_std_diff_pct": [
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 12 Hermitage",
+   "address": "4246 Andrew Jackson Pkwy",
+   "square_footage": 280,
+   "eui": 1297.9,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 1039.51,
+   "total_energy_costs": 13141.85
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 12 Hermitage",
+   "address": "4246 Andrew Jackson Pkwy",
+   "square_footage": 280,
+   "eui": 1192.4,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 946.88,
+   "total_energy_costs": 11006.76
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 11 Joelton New",
+   "address": "7107 Whites Creek Pike",
+   "square_footage": 459,
+   "eui": 1166.1,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 923.79,
+   "total_energy_costs": 21199.49
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 01 Picture Ridge",
+   "address": "3801 Picture Ridge Terrace",
+   "square_footage": 459,
+   "eui": 1150.3,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 909.92,
+   "total_energy_costs": 21317.14
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 09 Pasquo",
+   "address": "8871 Griffith Road",
+   "square_footage": 459,
+   "eui": 1142.5,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 903.07,
+   "total_energy_costs": 19091.63
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 09 Pasquo",
+   "address": "8871 Griffith Road",
+   "square_footage": 459,
+   "eui": 1127.4,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 889.82,
+   "total_energy_costs": 17201.65
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Radio Tower 01 Picture Ridge",
+   "address": "3801 Picture Ridge Terrace",
+   "square_footage": 459,
+   "eui": 1106.3,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 871.29,
+   "total_energy_costs": 21929.05
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 11 Joelton New",
+   "address": "7107 Whites Creek Pike",
+   "square_footage": 459,
+   "eui": 1059.1,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 829.85,
+   "total_energy_costs": 17923.09
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Radio Tower 06 Greer Rd",
+   "address": "2586 Greer Road",
+   "square_footage": 459,
+   "eui": 1047.9,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 820.02,
+   "total_energy_costs": 16678.0
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Police - Academy, Gun Range - Large",
+   "address": "2705 Tucker Road",
+   "square_footage": 394,
+   "eui": 741.5,
+   "cbecs_2018_eui": 82.1,
+   "std_diff_pct_derived": 803.17,
+   "total_energy_costs": 10801.36
+  }
+ ],
+ "top8_by_cost": [
+  {
+   "year": "2022",
+   "department": "Library",
+   "building": "Main Library",
+   "address": "615 Church Street",
+   "square_footage": 300000,
+   "eui": 199.2,
+   "cbecs_2018_eui": 82.1,
+   "std_diff_pct_derived": 142.63,
+   "total_energy_costs": 1021927.14
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Justice A. A. Birch Building",
+   "address": "408 2nd Avenue North",
+   "square_footage": 242623,
+   "eui": 171.4,
+   "cbecs_2018_eui": 86.5,
+   "std_diff_pct_derived": 98.15,
+   "total_energy_costs": 951704.04
+  },
+  {
+   "year": "2021",
+   "department": "Library",
+   "building": "Main Library",
+   "address": "615 Church Street",
+   "square_footage": 300000,
+   "eui": 204.9,
+   "cbecs_2018_eui": 82.1,
+   "std_diff_pct_derived": 149.57,
+   "total_energy_costs": 898736.13
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Justice A. A. Birch Building",
+   "address": "408 2nd Avenue North",
+   "square_footage": 242623,
+   "eui": 179.1,
+   "cbecs_2018_eui": 86.5,
+   "std_diff_pct_derived": 107.05,
+   "total_energy_costs": 852083.28
+  },
+  {
+   "year": "2022",
+   "department": "Sheriff's Office",
+   "building": "Downtown Detention Center",
+   "address": "200 James Robertson Pkwy",
+   "square_footage": 319000,
+   "eui": 106.5,
+   "cbecs_2018_eui": 86.5,
+   "std_diff_pct_derived": 23.12,
+   "total_energy_costs": 781506.8
+  },
+  {
+   "year": "2021",
+   "department": "Sheriff's Office",
+   "building": "Downtown Detention Center",
+   "address": "200 James Robertson Pkwy",
+   "square_footage": 319000,
+   "eui": 99.9,
+   "cbecs_2018_eui": 86.5,
+   "std_diff_pct_derived": 15.49,
+   "total_energy_costs": 697865.39
+  },
+  {
+   "year": "2022",
+   "department": "Sheriff's Office",
+   "building": "Sheriff's Office Harding Campus",
+   "address": "5113 Harding Place",
+   "square_footage": 495000,
+   "eui": 44.8,
+   "cbecs_2018_eui": 86.5,
+   "std_diff_pct_derived": -48.21,
+   "total_energy_costs": 681712.59
+  },
+  {
+   "year": "2021",
+   "department": "Sheriff's Office",
+   "building": "Sheriff's Office Harding Campus",
+   "address": "5113 Harding Place",
+   "square_footage": 495000,
+   "eui": 47.5,
+   "cbecs_2018_eui": 86.5,
+   "std_diff_pct_derived": -45.09,
+   "total_energy_costs": 661551.83
+  }
+ ],
+ "top10_by_eui_min_10000_sqft": [
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Police - Madison Precinct & Regional Crime Lab",
+   "address": "400 Myatt Drive",
+   "square_footage": 84664,
+   "eui": 206.9,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 81.65,
+   "total_energy_costs": 385557.49
+  },
+  {
+   "year": "2021",
+   "department": "Library",
+   "building": "Main Library",
+   "address": "615 Church Street",
+   "square_footage": 300000,
+   "eui": 204.9,
+   "cbecs_2018_eui": 82.1,
+   "std_diff_pct_derived": 149.57,
+   "total_energy_costs": 898736.13
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Police - Madison Precinct & Regional Crime Lab",
+   "address": "400 Myatt Drive",
+   "square_footage": 84664,
+   "eui": 204.6,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 79.63,
+   "total_energy_costs": 438252.93
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "E911 Backup Center",
+   "address": "5240 Harding Place",
+   "square_footage": 10430,
+   "eui": 201.6,
+   "cbecs_2018_eui": 113.9,
+   "std_diff_pct_derived": 77.0,
+   "total_energy_costs": 64265.69
+  },
+  {
+   "year": "2021",
+   "department": "Parks",
+   "building": "Centennial Sportsplex",
+   "address": "222 25th Ave North",
+   "square_footage": 180000,
+   "eui": 200.9,
+   "cbecs_2018_eui": 82.1,
+   "std_diff_pct_derived": 144.7,
+   "total_energy_costs": 549401.76
+  },
+  {
+   "year": "2022",
+   "department": "Library",
+   "building": "Main Library",
+   "address": "615 Church Street",
+   "square_footage": 300000,
+   "eui": 199.2,
+   "cbecs_2018_eui": 82.1,
+   "std_diff_pct_derived": 142.63,
+   "total_energy_costs": 1021927.14
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Fleet - Heavy Shop",
+   "address": "941 Dr. Richard G. Adams Dr",
+   "square_footage": 56199,
+   "eui": 194.7,
+   "cbecs_2018_eui": 50.9,
+   "std_diff_pct_derived": 282.51,
+   "total_energy_costs": 94441.95
+  },
+  {
+   "year": "2022",
+   "department": "MNPS",
+   "building": "Transportation Facility (Woodycrest)",
+   "address": "336 Woodycrest Ave",
+   "square_footage": 44100,
+   "eui": 194.1,
+   "cbecs_2018_eui": 82.1,
+   "std_diff_pct_derived": 136.42,
+   "total_energy_costs": 193089.1
+  },
+  {
+   "year": "2021",
+   "department": "General Services",
+   "building": "Fleet - Heavy Shop",
+   "address": "941 Dr. Richard G. Adams Dr",
+   "square_footage": 56199,
+   "eui": 191.2,
+   "cbecs_2018_eui": 50.9,
+   "std_diff_pct_derived": 275.64,
+   "total_energy_costs": 83888.26
+  },
+  {
+   "year": "2022",
+   "department": "General Services",
+   "building": "Lentz Public Health Center",
+   "address": "2500 Charlotte Avenue",
+   "square_footage": 108365,
+   "eui": 190.4,
+   "cbecs_2018_eui": 82.0,
+   "std_diff_pct_derived": 132.2,
+   "total_energy_costs": 445033.15
+  }
+ ],
+ "radio_tower_rows": 14,
+ "radio_tower_max_sqft": 459,
+ "human_scale_derived": {
+  "above_benchmark_one_in_x": 2.66,
+  "cost_per_sqft_all_rows_derived": 1.67,
+  "median_building_eui": 60.8
+ },
+ "internal_control": "department rows, year rows, and CBECS category rows each sum to the valid-EUI row count; EUI identity (Total_Energy_Use_kBTU / Square_Footage) reproduces published EUI within 1.0 on all 674 valid rows (audit)"
+}

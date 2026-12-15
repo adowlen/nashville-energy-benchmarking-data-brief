@@ -1,0 +1,26 @@
+{
+ "checks": {
+  "rows": true,
+  "valid_eui_rows": true,
+  "unique_buildings": true,
+  "median_eui": true,
+  "above_rows": true,
+  "above_share_pct": true,
+  "total_costs": true,
+  "top_department_by_cost": true,
+  "top_eui_building": true
+ },
+ "pass": true,
+ "recomputed": {
+  "rows": 675,
+  "valid_eui_rows": 674,
+  "unique_buildings": 340,
+  "median_eui": 60.8,
+  "above_rows": 253,
+  "above_share_pct": 37.54,
+  "total_costs": 67851995.23,
+  "top_department_by_cost": "MNPS",
+  "top_eui_building": "Radio Tower 12 Hermitage",
+  "top_eui": 1297.9
+ }
+}

@@ -1,0 +1,43 @@
+rows=675 columns=['OBJECTID', 'Year', 'Department', 'Building_Name', 'Building_Address', 'Square_Footage', 'EnergyStar_Building_Type', 'EnergyStar_Building_Category', 'CBECS_Building_Category', 'EUI', 'CBECS_2018_EUI', 'National_EUI_Percent_Diff', 'CBECS_2018_US_South_EUI', 'Regional_EUI_Percent_Diff', 'Total_Energy_Use_kBTU', 'Electricity_Use_kWh', 'Natural_Gas_Use_therms', 'Chilled_Water_Use_ton_hours', 'Steam_Use_lbs', 'ECI', 'CBECS_2018_ECI', 'National_ECI_Percent_Diff', 'CBECS_2018_US_South_ECI', 'Regional_ECI_Percent_Diff', 'Total_Energy_Costs', 'Electricity_Costs', 'Natural_Gas_Costs', 'Chilled_Water_Costs', 'Steam_Costs']
+SENTINEL Square_Footage: null=0 zero=0 negative=0 positive=675 min=280 max=495000
+SENTINEL EUI: null=0 zero=1 negative=0 positive=674 min=0.0 max=1297.9
+SENTINEL CBECS_2018_EUI: null=0 zero=0 negative=0 positive=675 min=16.6 max=263.7
+SENTINEL National_EUI_Percent_Diff: null=0 zero=0 negative=422 positive=253 min=-200.0 max=167.7
+SENTINEL CBECS_2018_US_South_EUI: null=0 zero=0 negative=0 positive=675 min=17.1 max=273.3
+SENTINEL Regional_EUI_Percent_Diff: null=0 zero=0 negative=417 positive=258 min=-200.0 max=173.0
+SENTINEL Total_Energy_Use_kBTU: null=0 zero=1 negative=0 positive=674 min=0 max=61459610
+SENTINEL Electricity_Use_kWh: null=1 zero=0 negative=0 positive=674 min=365.0 max=6894450.0
+SENTINEL Natural_Gas_Use_therms: null=104 zero=14 negative=0 positive=557 min=0.0 max=214249.0
+SENTINEL Chilled_Water_Use_ton_hours: null=665 zero=0 negative=0 positive=10 min=275429.0 max=2528058.0
+SENTINEL Steam_Use_lbs: null=665 zero=0 negative=0 positive=10 min=1476386.0 max=11538797.0
+SENTINEL ECI: null=0 zero=1 negative=0 positive=674 min=0.0 max=47.8
+SENTINEL CBECS_2018_ECI: null=0 zero=0 negative=0 positive=675 min=0.36 max=5.15
+SENTINEL Total_Energy_Costs: null=0 zero=1 negative=0 positive=674 min=0.0 max=1021927.14
+SENTINEL Electricity_Costs: null=1 zero=0 negative=0 positive=674 min=472.74 max=681712.59
+SENTINEL Natural_Gas_Costs: null=108 zero=7 negative=0 positive=560 min=0.0 max=140883.07
+SENTINEL Chilled_Water_Costs: null=665 zero=0 negative=0 positive=10 min=56278.62 max=356043.81
+SENTINEL Steam_Costs: null=665 zero=0 negative=0 positive=10 min=30392.38 max=238852.6
+VALID_EUI_BASIS rows with EUI>0: 674 of 675; unknown (null/zero/negative EUI) excluded from every EUI rate denominator
+UNIT_AGREEMENT EUI identity on 674 rows with energy, area and EUI all >0: median abs diff=0.0262, max abs diff=0.7259, rows within 1.0=674, rows within 5.0=674
+UNIT_AGREEMENT rates: EUI is kBTU/sq ft over sq ft; cost shares are dollars over dollars on the same rows; above-benchmark shares are rows over rows on a stated basis. No cross-basis division is used.
+POLARITY percent-diff recomputation on 674 rows with published National_EUI_Percent_Diff: median abs gap=4.1596, max abs gap=871.8083, rows within 1.0pp=161, rows within 5.0pp=362
+DEFINITION CHECK published National_EUI_Percent_Diff vs SYMMETRIC percent difference ((EUI-CBECS)/mean(EUI,CBECS)*100): median abs gap=0.0419, max abs gap=0.8128, rows within 0.2pp=665 of 674
+DEFINITION TRAP: the published percent-diff fields match the symmetric percent difference (bounded at -200/+200), NOT the standard percent difference ((EUI-CBECS)/CBECS*100). A published value of -191.6 or -200.0 is impossible under the standard definition. This brief recomputes the standard percent difference from EUI and CBECS_2018_EUI and labels it derived; published diff values are never quoted as percent above/below benchmark.
+MATCHED above-benchmark (EUI > CBECS_2018_EUI, both >0): 253 rows; EXCLUDED from that set on same basis: 421 rows at or below benchmark; rows outside basis (EUI or CBECS null/zero): 1
+MATCHED SAMPLE (3 rows above benchmark):
+  FIRE ENGINE COMPANY NO. 05A | Dept=Fire Dept. | Year=2021 | EUI=116.6 CBECS=86.5 published_diff=29.7
+  FIRE ENGINE COMPANY NO. 14 | Dept=Fire Dept. | Year=2021 | EUI=185.6 CBECS=86.5 published_diff=72.8
+  FIRE ENGINE COMPANY NO. 17 | Dept=Fire Dept. | Year=2021 | EUI=169.2 CBECS=86.5 published_diff=64.7
+EXCLUDED SAMPLE (3 rows at or below benchmark):
+  Expo Buildings | Dept=Fairgrounds | Year=2021 | EUI=54.3 CBECS=82.1 published_diff=-40.8
+  Fair Park Restrooms | Dept=Fairgrounds | Year=2021 | EUI=1.8 CBECS=82.1 published_diff=-191.6
+  Grandstands | Dept=Fairgrounds | Year=2021 | EUI=43.4 CBECS=82.1 published_diff=-61.7
+POLARITY WORKED EXAMPLE: FIRE ENGINE COMPANY NO. 05A EUI 116.6 minus CBECS 86.5 = 30.10 > 0, so above benchmark; sign of published diff = 1.0
+COUNTER Year: {'2021': 335, '2022': 340}
+COUNTER Department: {'Fairgrounds': 6, "Farmers' Market": 2, 'Fire Dept.': 32, 'General Services': 180, 'Library': 40, 'MAC': 14, 'MNPS': 278, 'MTA': 6, 'NDOT': 16, 'Parks': 93, "Sheriff's Office": 5, 'Health': 3}
+COUNTER EnergyStar_Building_Type: {'Convention Center': 2, 'Other - Entertainment/Public Assembly': 2, 'Other': 2, 'Food Service': 2, 'Fire Station': 78, 'Vocational School': 8, 'Other - Public Services': 28, 'Mixed Use Property': 6, 'Library': 40, 'Fitness Center/Health Club/Gym': 48, 'Office': 27, 'Mailing Center/Post Office': 2, 'Pre-school/Daycare': 16, 'Courthouse': 8, 'Non-Refrigerated Warehouse': 12, 'Residence Hall/Dormitory': 4, 'Data Center': 18, 'Repair Services': 8, 'Other - Services': 2, 'K-12 School': 268, 'Outpatient Rehabilitation/Physical Therapy': 2, 'Prison/Incarceration': 6, 'Urgent Care/Clinic/Other Outpatient': 7, 'Performing Arts': 4, 'Parking': 2, 'Police Station': 14, 'Laboratory': 6, 'Other - Education': 2, 'Distribution Center': 2, 'Transportation Terminal/Station': 6, 'Social/Meeting Hall': 23, 'Repair Services (Vehicle, Shoe, Locksmith, etc.)': 14, 'Other - Recreation': 2, 'Bowling Alley': 2, 'Museum': 2}
+COUNTER EnergyStar_Building_Category: {'Public Assembly': 81, 'Food Sales & Service': 2, 'Public Services': 182, 'Education': 294, 'Mixed Use': 6, 'Entertainment/Public Assembly': 6, 'Office': 27, 'Warehouse': 14, 'Lodging/Residential': 4, 'Technology/Science': 24, 'Services': 24, 'Healthcare': 9, 'Parking': 2}
+COUNTER CBECS_Building_Category: {'Public Assembly': 137, 'Food Service': 2, 'Public Order & Safety': 114, 'Education': 294, 'Other': 44, 'Office': 27, 'Service': 28, 'Warehouse - Nonrefrigerated': 14, 'Lodging': 4, 'Healthcare - Outpatient': 9, 'Vacant': 2}
+DUPLICATES rows sharing Year+Building_Name+Building_Address: 0; unique Year+Name+Address keys: 675
+YEARS Counter: {'2021': 335, '2022': 340}
+AUDIT PASS
